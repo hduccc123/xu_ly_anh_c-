@@ -1,0 +1,54 @@
+D:\Image Processing\Grey Level Transformation\Grey Level Transformation\bin\Debug\Grey Level Transformation.exe.config
+D:\Image Processing\Grey Level Transformation\Grey Level Transformation\bin\Debug\Grey Level Transformation.exe
+D:\Image Processing\Grey Level Transformation\Grey Level Transformation\bin\Debug\Grey Level Transformation.pdb
+D:\Image Processing\Grey Level Transformation\Grey Level Transformation\obj\Debug\Grey Level Transformation.csproj.AssemblyReference.cache
+D:\Image Processing\Grey Level Transformation\Grey Level Transformation\obj\Debug\Grey_Level_Transformation.FrmMain.resources
+D:\Image Processing\Grey Level Transformation\Grey Level Transformation\obj\Debug\Grey_Level_Transformation.Properties.Resources.resources
+D:\Image Processing\Grey Level Transformation\Grey Level Transformation\obj\Debug\Grey Level Transformation.csproj.GenerateResource.cache
+D:\Image Processing\Grey Level Transformation\Grey Level Transformation\obj\Debug\Grey Level Transformation.csproj.CoreCompileInputs.cache
+D:\Image Processing\Grey Level Transformation\Grey Level Transformation\obj\Debug\Grey Level Transformation.exe
+D:\Image Processing\Grey Level Transformation\Grey Level Transformation\obj\Debug\Grey Level Transformation.pdb
+D:\Image Processing\Grey Level Transformation\Grey Level Transformation\obj\Debug\Grey_Level_Transformation.FrmGreyImage.resources
+D:\Image Processing\Grey Level Transformation\Grey Level Transformation\obj\Debug\Grey_Level_Transformation.Logarit.resources
+D:\Image Processing\Grey Level Transformation\Grey Level Transformation\obj\Debug\Grey_Level_Transformation.HamMu.resources
+D:\Image Processing\Grey Level Transformation\Grey Level Transformation\obj\Debug\Grey_Level_Transformation.InTensity.resources
+D:\Image Processing\Grey Level Transformation\Grey Level Transformation\obj\Debug\Grey_Level_Transformation.ImageAveraging.resources
+D:\Image Processing\Grey Level Transformation\Grey Level Transformation\obj\Debug\Grey_Level_Transformation.Histogram.resources
+D:\Image Processing\Grey Level Transformation\Grey Level Transformation\obj\Debug\Grey_Level_Transformation.Histogramform.resources
+D:\Image Processing\Grey Level Transformation\Grey Level Transformation\obj\Debug\Grey_Level_Transformation.LocTrungBinh.resources
+D:\Image Processing\Grey Level Transformation\Grey Level Transformation\obj\Debug\Grey_Level_Transformation.MinMax.resources
+C:\Users\ADMIN\Downloads\Image Processing\Grey Level Transformation\Grey Level Transformation\bin\Debug\Grey Level Transformation.exe.config
+C:\Users\ADMIN\Downloads\Image Processing\Grey Level Transformation\Grey Level Transformation\bin\Debug\Grey Level Transformation.exe
+C:\Users\ADMIN\Downloads\Image Processing\Grey Level Transformation\Grey Level Transformation\bin\Debug\Grey Level Transformation.pdb
+C:\Users\ADMIN\Downloads\Image Processing\Grey Level Transformation\Grey Level Transformation\obj\Debug\Grey Level Transformation.csproj.AssemblyReference.cache
+C:\Users\ADMIN\Downloads\Image Processing\Grey Level Transformation\Grey Level Transformation\obj\Debug\Grey_Level_Transformation.FrmGreyImage.resources
+C:\Users\ADMIN\Downloads\Image Processing\Grey Level Transformation\Grey Level Transformation\obj\Debug\Grey_Level_Transformation.FrmMain.resources
+C:\Users\ADMIN\Downloads\Image Processing\Grey Level Transformation\Grey Level Transformation\obj\Debug\Grey_Level_Transformation.HamMu.resources
+C:\Users\ADMIN\Downloads\Image Processing\Grey Level Transformation\Grey Level Transformation\obj\Debug\Grey_Level_Transformation.Histogram.resources
+C:\Users\ADMIN\Downloads\Image Processing\Grey Level Transformation\Grey Level Transformation\obj\Debug\Grey_Level_Transformation.Histogramform.resources
+C:\Users\ADMIN\Downloads\Image Processing\Grey Level Transformation\Grey Level Transformation\obj\Debug\Grey_Level_Transformation.ImageAveraging.resources
+C:\Users\ADMIN\Downloads\Image Processing\Grey Level Transformation\Grey Level Transformation\obj\Debug\Grey_Level_Transformation.InTensity.resources
+C:\Users\ADMIN\Downloads\Image Processing\Grey Level Transformation\Grey Level Transformation\obj\Debug\Grey_Level_Transformation.LocTrungBinh.resources
+C:\Users\ADMIN\Downloads\Image Processing\Grey Level Transformation\Grey Level Transformation\obj\Debug\Grey_Level_Transformation.Logarit.resources
+C:\Users\ADMIN\Downloads\Image Processing\Grey Level Transformation\Grey Level Transformation\obj\Debug\Grey_Level_Transformation.MinMax.resources
+C:\Users\ADMIN\Downloads\Image Processing\Grey Level Transformation\Grey Level Transformation\obj\Debug\Grey_Level_Transformation.Properties.Resources.resources
+C:\Users\ADMIN\Downloads\Image Processing\Grey Level Transformation\Grey Level Transformation\obj\Debug\Grey Level Transformation.csproj.GenerateResource.cache
+C:\Users\ADMIN\Downloads\Image Processing\Grey Level Transformation\Grey Level Transformation\obj\Debug\Grey Level Transformation.csproj.CoreCompileInputs.cache
+C:\Users\ADMIN\Downloads\Image Processing\Grey Level Transformation\Grey Level Transformation\obj\Debug\Grey Level Transformation.exe
+C:\Users\ADMIN\Downloads\Image Processing\Grey Level Transformation\Grey Level Transformation\obj\Debug\Grey Level Transformation.pdb
+D:\Image Processing\Image Processing\Grey Level Transformation\Grey Level Transformation\bin\Debug\Grey Level Transformation.exe.config
+D:\Image Processing\Image Processing\Grey Level Transformation\Grey Level Transformation\obj\Debug\Grey Level Transformation.exe
+D:\Image Processing\Image Processing\Grey Level Transformation\Grey Level Transformation\obj\Debug\Grey Level Transformation.pdb
+D:\Image Processing\Image Processing\Grey Level Transformation\Grey Level Transformation\obj\Debug\Grey Level Transformation.csprojResolveAssemblyReference.cache
+D:\Image Processing\Image Processing\Grey Level Transformation\Grey Level Transformation\obj\Debug\Grey_Level_Transformation.FrmGreyImage.resources
+D:\Image Processing\Image Processing\Grey Level Transformation\Grey Level Transformation\obj\Debug\Grey_Level_Transformation.FrmMain.resources
+D:\Image Processing\Image Processing\Grey Level Transformation\Grey Level Transformation\obj\Debug\Grey_Level_Transformation.HamMu.resources
+D:\Image Processing\Image Processing\Grey Level Transformation\Grey Level Transformation\obj\Debug\Grey_Level_Transformation.Histogram.resources
+D:\Image Processing\Image Processing\Grey Level Transformation\Grey Level Transformation\obj\Debug\Grey_Level_Transformation.Histogramform.resources
+D:\Image Processing\Image Processing\Grey Level Transformation\Grey Level Transformation\obj\Debug\Grey_Level_Transformation.ImageAveraging.resources
+D:\Image Processing\Image Processing\Grey Level Transformation\Grey Level Transformation\obj\Debug\Grey_Level_Transformation.InTensity.resources
+D:\Image Processing\Image Processing\Grey Level Transformation\Grey Level Transformation\obj\Debug\Grey_Level_Transformation.LocTrungBinh.resources
+D:\Image Processing\Image Processing\Grey Level Transformation\Grey Level Transformation\obj\Debug\Grey_Level_Transformation.Logarit.resources
+D:\Image Processing\Image Processing\Grey Level Transformation\Grey Level Transformation\obj\Debug\Grey_Level_Transformation.MinMax.resources
+D:\Image Processing\Image Processing\Grey Level Transformation\Grey Level Transformation\obj\Debug\Grey_Level_Transformation.Properties.Resources.resources
+D:\Image Processing\Image Processing\Grey Level Transformation\Grey Level Transformation\obj\Debug\Grey Level Transformation.csproj.GenerateResource.Cache
